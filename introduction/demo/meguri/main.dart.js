@@ -104305,7 +104305,7 @@ A.adH.prototype={
 $0(){A.cC(this.a,!1).jp("/tourist",t.X)},
 $S:0}
 A.adI.prototype={
-$0(){A.cC(this.a,!1).jp("/reconstraction",t.X)},
+$0(){A.cC(this.a,!1).jp("/reconstruction",t.X)},
 $S:0}
 A.adJ.prototype={
 $0(){if(this.a.c!==B.nq)A.cC(this.b,!1).jp("/emergency",t.X)},
